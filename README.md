@@ -1,30 +1,24 @@
 # LiveContainer 侧载源（嗣海）
 
-## 一个源加全部（推荐）
+## 一个源加全部
 
-手动添加下面这一个 JSON，等于把 33 个 JSON 软件源 + WuXu 全部加完（4743 个应用，按包名去重）：
+手动添加下面这一个 JSON，等于把 48 个源全部加完（6061 个应用，按包名去重）：
 
 ```
 https://raw.githubusercontent.com/jingcaifeng666-prog/livecontainer-sources/main/sihai-all.json
 ```
 
-如果手机里已经加了 Kevin / AltStore / 小王四类 / Tony / AltGallery / SideStore / WuXu++ / Quantum++ / CyPwn，只加这个补齐源，等于补上剩下 22 个源（2057 个应用）：
-
-```
-https://raw.githubusercontent.com/jingcaifeng666-prog/livecontainer-sources/main/sihai-rest.json
-```
-
-两个聚合 JSON 是静态快照（2026-12-30 生成），原源更新后需重新生成推送，地址不变、不用重新添加。
+当前版本 **2026.12.30**，每周三自动更新一次，版本号就是更新日期（年.月.日）。地址不变，不用重新添加，LiveContainer 里刷新源即可看到新版本日期。
 
 ## 清单文件
 
+- `sihai-all.json`：全量聚合源（只留这一个）
+- `sources.txt`：聚合的 47 个 JSON 软件源地址（另含 WuXu++）
 - `modules.txt`：14 个模块仓库（owner/repo 一行一个，宿主增强插件导入框整段粘贴）
-- `sources.txt`：33 个 JSON 软件源地址
 - `github-repos.txt`：完整 URL 版仓库清单
-- `sihai-all.json`：全量聚合源
-- `sihai-rest.json`：补齐聚合源
 
 ---
+
 
 # LiveContainer 模块源清单（2026-12-28 实测）
 

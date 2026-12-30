@@ -31,3 +31,17 @@ https://raw.githubusercontent.com/2nkn0w/ipalibrary.me-source/main/ipalibrary_so
 https://randomblock1.com/altstore/apps.json
 https://burritosoftware.github.io/altstore/channels/burritosource.json
 https://driftywinds.github.io/AltStore/apps.json
+https://raw.githubusercontent.com/RadhityaOG/IPA-Libary/refs/heads/main/repo.json
+https://raw.githubusercontent.com/vaeann/AltSource/main/apps-all.json
+https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json
+https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json
+https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json
+https://ipa.cypwn.xyz/cypwn_ts.json
+https://repo.owo.network/
+https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/altstore-repo.json
+https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json
+https://connect.sidestore.io/apps.json
+https://bunduuk.github.io/altstore-source/apps.json
+https://theodyssey.dev/altstore/odysseysource.json
+https://raw.githubusercontent.com/cbruegg/altstore-source/refs/heads/main/source.json
+https://raw.githubusercontent.com/Auties00/Artemis/refs/heads/main/source.json
