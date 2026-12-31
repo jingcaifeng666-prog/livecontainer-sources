@@ -23,3 +23,4 @@ https://github.com/Provenance-Emu/Provenance
 https://github.com/Kianuni/Camlo
 https://github.com/Wow-CaiCai/Coda
 https://github.com/123huaiyy/LiveContainer-Ultimate
+https://github.com/ldjx7/multi-agent-account-manager
